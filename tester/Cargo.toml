@@ -17,7 +17,7 @@ path = "src/bin.rs"
 
 
 [dependencies]
-rand = { version = "0.8.4", features = ["small_rng"] }
+rand = { version = "0.8.6", features = ["small_rng"] }
 sha2 = "0.9.1"
 digest = "0.9.0"
 hex = "0.4.2"
